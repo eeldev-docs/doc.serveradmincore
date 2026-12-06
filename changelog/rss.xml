@@ -4,10 +4,45 @@
         <title>Server Admin Core Changelog</title>
         <link>https://serveradmincore.eeldev.com/changelog</link>
         <description>Release notes for Server Admin Core</description>
-        <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Server Admin Core 1.2.0]]></title>
+            <link>https://serveradmincore.eeldev.com/changelog/1-2-0</link>
+            <guid>https://serveradmincore.eeldev.com/changelog/1-2-0</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[GENERAL]]></description>
+            <content:encoded><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="general"><strong>GENERAL</strong><a href="https://serveradmincore.eeldev.com/changelog/1-2-0#general" class="hash-link" aria-label="Direct link to general" title="Direct link to general" translate="no">​</a></h2>
+<ul>
+<li class="">New built-in <strong>admin menu</strong> for players with moderation permissions. Open it with <strong>F7</strong>, or change the key with <strong>Admin Menu Key</strong> in the project settings. Blueprints can open it with <strong>Toggle Admin Menu</strong> on the ServerAdminCore Player Component</li>
+<li class="">ServerAdminCore now runs in <strong>standalone</strong> games by default, and the local player of a standalone game gets the owner group the same way a listen server host does. The admin menu works in standalone, as a listen server host and on a dedicated server client</li>
+<li class="">The free <a class="" href="https://serveradmincore.eeldev.com/docfiles/remote/companion-tools">companion tools</a> have new pages and commands for the features below</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="added"><strong>ADDED</strong><a href="https://serveradmincore.eeldev.com/changelog/1-2-0#added" class="hash-link" aria-label="Direct link to added" title="Direct link to added" translate="no">​</a></h2>
+<ul>
+<li class=""><strong>Admin menu pages:</strong>
+<ul>
+<li class=""><strong>Live</strong>: server status that refreshes every few seconds, chat history and a chat input</li>
+<li class=""><strong>Players</strong>: ping, idle time, sorting, search, and Kick, Mute and Ban buttons</li>
+<li class=""><strong>Sanctions</strong>: bans and mutes with Unban and Unmute, and ban or mute by player id for players who are not online</li>
+<li class=""><strong>Server</strong>: announcements, map change, restart, shutdown, cancel, save, reload and whitelist controls</li>
+<li class=""><strong>Staff</strong>: staff and group lists</li>
+<li class=""><strong>Console</strong>: run any command you may use, with a list of those commands</li>
+<li class=""><strong>Admin log</strong> and a <strong>player details</strong> page with notes, IP address (with <code>info.ip</code>), message, group change, IP ban and note buttons</li>
+</ul>
+</li>
+<li class="">Permanent bans and mutes from the menu: leave the duration empty</li>
+<li class=""><strong>Chat filter</strong> settings: blocked words that are censored or drop the message, spam protection that mutes players who send too many messages, and blocking of repeated messages. Players with <code>serveradmincore.chat.bypass</code> are never filtered</li>
+<li class=""><strong>bring</strong>, <strong>goto</strong>, <strong>heal</strong> and <strong>spectate</strong> commands with the <code>teleport</code>, <code>heal</code> and <code>spectate</code> permissions</li>
+<li class=""><strong>On Heal Request</strong> event on the ServerAdminCore subsystem. Bind it in your game to heal the player when a moderator uses <code>heal</code></li>
+<li class=""><strong>Idle Seconds</strong> on player info</li>
+<li class=""><strong>Chat Filter</strong>, <strong>Teleport</strong>, <strong>Heal</strong> and <strong>Spectate</strong> admin log actions</li>
+<li class="">Web panel: <strong>Server</strong> tab, idle and high ping marking, and Info, Msg and Heal buttons on players</li>
+<li class="">Discord bot: <code>/info</code>, <code>/staff</code>, <code>/maps</code>, <code>/map</code>, <code>/shutdown</code>, <code>/warnall</code>, <code>/msg</code>, <code>/note</code>, <code>/heal</code> and <code>/whitelist</code> commands</li>
+</ul>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Server Admin Core 1.1.0]]></title>
             <link>https://serveradmincore.eeldev.com/changelog/1-1-0</link>
