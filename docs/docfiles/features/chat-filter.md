@@ -1,5 +1,5 @@
 ---
-sidebar_position: 14
+sidebar_position: 7
 title: Chat Filter and Spam Protection
 ---
 
