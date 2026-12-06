@@ -40,6 +40,10 @@ All built-in nodes. In C++ they are available as constants in the `ServerAdminCo
 | `serveradmincore.cancel` | `Cancel` | `cancel` |
 | `serveradmincore.logs` | `Logs` | `logs`, admin panel logs |
 | `serveradmincore.reload` | `Reload` | `reload`, `save` |
+| `serveradmincore.chat.bypass` | `ChatBypass` | Never filtered by the [chat filter](../features/chat-filter) |
+| `serveradmincore.teleport` | `Teleport` | `bring`, `goto` |
+| `serveradmincore.heal` | `Heal` | `heal` |
+| `serveradmincore.spectate` | `Spectate` | `spectate` |
 
 ## Matching rules
 

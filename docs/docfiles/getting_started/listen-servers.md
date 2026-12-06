@@ -43,5 +43,9 @@ web service.
 
 ## Standalone
 
-In a standalone (single player) game there is no server. Server Admin Core stays off unless you enable
-**Active In Standalone**.
+In a standalone (single player) game the player is both server and client. Server Admin Core runs there by default
+(**Active In Standalone**), so the [admin menu](../features/admin-menu) and every command work in single player and in the editor.
+
+- The local player gets the owner group while **Listen Server Host Is Owner** is on, exactly like a listen server host.
+- The player can't be kicked, banned or muted, since there is no one else to do it.
+- Turn **Active In Standalone** off if you don't want Server Admin Core to run in single player at all.

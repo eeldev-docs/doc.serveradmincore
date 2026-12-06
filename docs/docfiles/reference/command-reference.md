@@ -87,6 +87,15 @@ See [Targeting players](../features/server-commands#targeting-players) for what 
 | `shutdown` | `stop` | `[delay] [reason]` | `serveradmincore.shutdown` | Shut down (default 60s) |
 | `cancel` | `abort` | | `serveradmincore.cancel` | Cancel map change / restart / shutdown |
 
+## Teleport, heal and spectate
+
+| Command | Aliases | Usage | Permission | Description |
+|---|---|---|---|---|
+| `bring` | `tphere` | `<player>` | `serveradmincore.teleport` | Teleport a player to you |
+| `goto` | `tp` | `<player>` | `serveradmincore.teleport` | Teleport yourself to a player |
+| `heal` | `revive` | `<player> [amount]` | `serveradmincore.heal` | Fires **On Heal Request**, see [Teleport, heal and spectate](../features/server-commands#teleport-heal-and-spectate) |
+| `spectate` | `spec` | `<player\|off>` | `serveradmincore.spectate` | Move your camera to a player, or back with `off` |
+
 ## Logs and data
 
 | Command | Aliases | Usage | Permission | Description |

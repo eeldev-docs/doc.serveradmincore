@@ -21,7 +21,8 @@ Bind these on **Get Server Admin Core**, on the server.
 | **On Player Group Changed** | Player Id, New Group | |
 | **On Whitelist Changed** | Enabled | |
 | **On Announcement** | Message, Type | Every announcement, including countdown warnings |
-| **On Chat Message** | Sender, Message | Chat sent through Server Admin Core, after the mute check |
+| **On Chat Message** | Sender, Message | Chat sent through Server Admin Core, after the mute check and the [chat filter](../features/chat-filter) |
+| **On Heal Request** | Target, Amount, Caller | A moderator ran `heal`. Apply the heal in your game. See [Teleport, heal and spectate](../features/server-commands#teleport-heal-and-spectate) |
 | **On Command Executed** | Caller, Command Line, Result | |
 | **On Pending Action Changed** | Action | Map change, restart or shutdown scheduled, cancelled or executed |
 | **On Admin Log** | Entry | Every admin log entry |

@@ -62,6 +62,12 @@ do anything it isn't allowed to.
 The reason is also stored on the subsystem, so you can show it after the client is back on the menu map. See
 [Showing the kick reason to the player](../features/kick#showing-the-kick-reason-to-the-player).
 
+## Admin menu
+
+| Function | Description |
+|---|---|
+| **Toggle Admin Menu** | Opens or closes the built-in [admin menu](../features/admin-menu) on the local player. Does nothing if the player's group has no access. |
+
 ## Admin panel requests
 
 See [Building an Admin Panel](admin-panel).

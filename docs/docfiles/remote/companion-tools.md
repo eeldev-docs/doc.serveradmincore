@@ -14,8 +14,8 @@ The download contains a README with the full setup, a license, third party notic
 | Program | What it does |
 |---|---|
 | **watchdog** | Starts and supervises the server, restarts it after crashes, runs scheduled restarts with an in-game countdown and can update the server through SteamCMD. |
-| **discordbot** | Posts the admin log and join and leave messages to Discord, bridges chat both ways and gives admins slash commands. |
-| **panel** | A web page with the player list, live feed, admin log, bans and a console. |
+| **discordbot** | Posts the admin log and join and leave messages to Discord, bridges chat both ways and gives admins slash commands such as `/players`, `/kick`, `/ban`, `/info`, `/map`, `/restart`, `/shutdown`, `/msg`, `/heal` and `/whitelist`. |
+| **panel** | A web page with the player list (ping and idle time), live feed, admin log, bans, a server tab for announcements, map changes, restarts and the whitelist, and a console. |
 
 ## Watchdog
 

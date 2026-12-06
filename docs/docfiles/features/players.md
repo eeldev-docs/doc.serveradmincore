@@ -62,6 +62,7 @@ The IP address is only shown to players with `serveradmincore.info.ip` (Admins a
 | Group Name, Group Priority | |
 | Is Online, Session Index | Index matches `#index` in commands |
 | Ping Ms | |
+| Idle Seconds | Seconds since the player last did anything. -1 for players that are not online |
 | IP Address | Stripped before it is sent to clients without `serveradmincore.info.ip` |
 | Joined Utc, Session Seconds | Current session |
 | First Seen Utc, Last Seen Utc | |

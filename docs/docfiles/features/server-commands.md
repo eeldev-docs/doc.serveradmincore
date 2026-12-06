@@ -5,7 +5,7 @@ title: Server Commands
 
 # Server Commands
 
-Server Admin Core comes with 38 built-in admin commands. They can be run from three places:
+Server Admin Core comes with 42 built-in admin commands. They can be run from three places:
 
 | From | How | Permissions |
 |---|---|---|
@@ -53,6 +53,19 @@ stat net
 
 From the **editor console**, or from tools that send Unreal console commands (RCON plugins, hosting panels), use the
 `sac` prefix: `sac players`, `sac ban Bob 7d Cheating`.
+
+## Teleport, heal and spectate
+
+| Command | Usage | Permission | What it does |
+|---|---|---|---|
+| `bring` | `<player>` | `serveradmincore.teleport` | Teleports the player to you, a short distance in front of your pawn |
+| `goto` | `<player>` | `serveradmincore.teleport` | Teleports you to the player |
+| `heal` | `<player> [amount]` | `serveradmincore.heal` | Asks your game to heal the player. An amount of 0 or no amount means a full heal |
+| `spectate` | `<player\|off>` | `serveradmincore.spectate` | Moves your camera to the player. `spectate off` returns it to your own pawn |
+
+`bring`, `goto` and `spectate` only work for a player who is in the game and has a pawn. They are refused from the server console and from the remote interfaces. `bring` respects the same rules as `kick`: a player can't bring someone of the same or a higher rank, and owners can't be targeted. All three are written to the [admin log](admin-logs).
+
+Server Admin Core doesn't know how your game stores health, so `heal` does nothing by itself. Bind **On Heal Request** (Target, Amount, Caller) on the Server Admin Core subsystem and apply the heal there. Without a binding the command replies that nothing can be healed. `heal` works from the console and the remote interfaces too.
 
 ## Help
 

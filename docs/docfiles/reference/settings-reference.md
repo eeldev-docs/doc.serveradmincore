@@ -14,8 +14,8 @@ title: Settings Reference
 |---|---|---|---|
 | **Enabled** | `bEnabled` | `true` | Turns ServerAdminCore on or off. |
 | **Active On Listen Server** | `bActiveOnListenServer` | `true` | Run ServerAdminCore on listen servers, where the hosting player's game is the server. Dedicated servers are always active. |
-| **Active In Standalone** | `bActiveInStandalone` | `false` | Also run ServerAdminCore in standalone games. |
-| **Listen Server Host Is Owner** | `bListenServerHostIsOwner` | `true` | On a listen server the hosting player is treated as an owner. |
+| **Active In Standalone** | `bActiveInStandalone` | `true` | Run ServerAdminCore in standalone games, so the admin menu and commands work in single player. |
+| **Listen Server Host Is Owner** | `bListenServerHostIsOwner` | `true` | On a listen server or in a standalone game the local player is treated as an owner. |
 | **Data Directory** | `DataDirectory` | – | Folder for data files. Empty = &lt;Project&gt;/Saved/ServerAdminCore. Relative paths are relative to the project folder. Can be overridden with -ServerAdminCoreDataDir=&lt;path&gt;. |
 | **Storage Class** | `StorageClass` | `ServerAdminCoreJsonStorage` | Storage backend. Subclass UServerAdminCoreStorage to use a database or web API instead of JSON files. |
 | **Auto Add Player Component** | `bAutoAddPlayerComponent` | `true` | Component added to every player controller on the server. Used for chat, commands, announcements and admin panels. |
@@ -58,6 +58,27 @@ title: Settings Reference
 | **Max Chat Message Length** | `MaxChatMessageLength` | `256` | Longer chat messages are cut. |
 | **Log Chat To Output** | `bLogChatToOutput` | `true` | Write chat to the output log. |
 | **Log All Commands** | `bLogAllCommands` | `false` | Writes every executed command to the admin log, in addition to the action itself. |
+
+## Admin Menu
+
+| Setting | Config key | Default | Description |
+|---|---|---|---|
+| **Admin Menu Key** | `AdminMenuKey` | `F7` | Key that opens the built-in [admin menu](../features/admin-menu). Set to None to open it only through Blueprint. |
+
+## Chat Filter
+
+See [Chat Filter and Spam Protection](../features/chat-filter).
+
+| Setting | Config key | Default | Description |
+|---|---|---|---|
+| **Chat Filter Enabled** | `bChatFilterEnabled` | `false` | Filters chat messages that contain any of the words in Chat Filter Words. Players with the chat.bypass permission are never filtered. |
+| **Chat Filter Words** | `ChatFilterWords` | – | Case-insensitive words or fragments that are not allowed in chat. |
+| **Chat Filter Censor** | `bChatFilterCensor` | `true` | When on, blocked words are replaced with asterisks and the message is still sent. When off, the whole message is dropped. |
+| **Chat Spam Protection** | `bChatSpamProtection` | `false` | Mutes players who send too many messages in a short time. |
+| **Chat Spam Max Messages** | `ChatSpamMaxMessages` | `5` | The most messages a player may send inside the spam window. |
+| **Chat Spam Window Seconds** | `ChatSpamWindowSeconds` | `8` | Length of the spam window in seconds. |
+| **Chat Spam Mute Seconds** | `ChatSpamMuteSeconds` | `60` | How long a spamming player is muted, in seconds. |
+| **Chat Block Duplicates** | `bChatBlockDuplicates` | `true` | Drops a message that repeats the player's previous message inside the spam window. |
 
 ## Announcements
 

@@ -1,9 +1,17 @@
 ---
 sidebar_position: 3
-title: Building an Admin Panel
+title: In-game Admin Menu
 ---
 
-# Building an Admin Panel
+# In-game Admin Menu
+
+Press **F7** as a moderator or owner to open the built-in Slate menu. Use **Esc**, **Close**, or the same key to return to the game. Change **Admin Menu Key** under **Project Settings → Plugins → Server Admin Core** to use a different key. Set it to **None** to supply your own input action and call **Toggle Admin Menu** on the local player's Server Admin Core Player Component.
+
+The player's permissions determine which pages and buttons appear. Use **Players** to kick, temporarily mute or temporarily ban a player. Choose the action, enter a duration such as `10m` or `7d` for a timed sanction, optionally add a reason and select **Confirm**. **Sanctions** shows bans and mutes and lets authorized staff lift them. **Admin log** shows recent actions. Use **Refresh** to request current data.
+
+To try the shortcut in the editor, choose **Play As Listen Server** with **Number of Players** set to **2**, focus the host's game window and press **F7**. The host gets owner permissions when **Listen Server Host Is Owner** is enabled. In **Standalone** or **Play As Client**, use a player with a moderator or owner assignment. See [Testing in the Editor](../getting_started/testing-in-editor).
+
+## Building a custom panel
 
 The [Player Component](player-component) has everything an in-game admin panel needs. Every request is answered with an
 event, and every request is permission checked on the server.

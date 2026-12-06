@@ -39,7 +39,8 @@ Want to see it first? Watch the [demo video](https://www.youtube.com/watch?v=1df
 | **[Player Notes](docfiles/features/player-notes)** | Private staff notes per player. |
 | **[Admin Logs](docfiles/features/admin-logs)** | Every action logged to memory, the output log and daily files. |
 | **[Remote Control](docfiles/remote/overview)** | RCON, REST API, WebSocket events and API tokens, plus a free watchdog, Discord bot and web panel. |
-| **[Blueprint](docfiles/blueprint/blueprint-overview) + [C++](docfiles/cpp/cpp-overview)** | Full API, events, an in-game admin panel bridge and pluggable storage. |
+| **[In-game admin menu](docfiles/blueprint/admin-panel)** | Press F7 to manage players, review bans and mutes, or read the admin log from the built-in Slate menu. |
+| **[Blueprint](docfiles/blueprint/blueprint-overview) + [C++](docfiles/cpp/cpp-overview)** | Full API, events, support for custom admin panels and pluggable storage. |
 
 ## Supported engine versions
 
