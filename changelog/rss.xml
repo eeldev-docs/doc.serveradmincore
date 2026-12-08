@@ -20,6 +20,7 @@
 <li class="">ServerAdminCore now runs in <strong>standalone</strong> games by default, and the local player of a standalone game gets the owner group the same way a listen server host does. The admin menu works in standalone, as a listen server host and on a dedicated server client</li>
 <li class="">The free <a class="" href="https://serveradmincore.eeldev.com/docfiles/remote/companion-tools">companion tools</a> have new pages and commands for the features below</li>
 </ul>
+<p><img decoding="async" loading="lazy" alt="The admin menu" src="https://serveradmincore.eeldev.com/assets/images/admin-menu-4e5e654c81ca042dae591c9e20caf820.png" width="667" height="436" class="img_ev3q"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="added"><strong>ADDED</strong><a href="https://serveradmincore.eeldev.com/changelog/1-2-0#added" class="hash-link" aria-label="Direct link to added" title="Direct link to added" translate="no">​</a></h2>
 <ul>
 <li class=""><strong>Admin menu pages:</strong>
