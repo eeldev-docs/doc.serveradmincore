@@ -51,6 +51,9 @@ const config = {
             description: 'Release notes for Server Admin Core',
           },
         },
+        googleTagManager: {
+          containerId: 'GTM-TBWTFHP2',
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
